@@ -30,8 +30,7 @@ static spi_device_handle_t s_spi;
 
 #define MARC_IDLE 0x01
 
-// Matches the known-working config: 868.0 MHz, GFSK, ~10 kBaud, fixed length 35,
-// FEC on, 24 preamble bytes, sync word 'S' 'P'
+
 static const uint8_t s_cfg[][2] = {
     {0x02, 0x06}, // IOCFG0: GDO0 = sync sent/received
     {0x03, 0x47}, // FIFOTHR
